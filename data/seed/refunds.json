@@ -1,0 +1,10 @@
+[
+  {"refund_id": "REF-001", "order_id": "ORD-1001", "date": "2025-02-12", "reason": "Defective item", "amount": 24.99, "status": "completed", "notes": "One widget arrived damaged; partial refund for one unit."},
+  {"refund_id": "REF-002", "order_id": "ORD-1002", "date": "2025-02-13", "reason": "Wrong item sent", "amount": 29.99, "status": "completed", "notes": "Adapter was wrong model. Customer kept cable; refund adapter only."},
+  {"refund_id": "REF-003", "order_id": "ORD-1007", "date": "2025-02-14", "reason": "Customer changed mind", "amount": 12.99, "status": "completed", "notes": "Returned 1 of 3 cables within window. Restocking fee waived."},
+  {"refund_id": "REF-004", "order_id": "ORD-1010", "date": "2025-02-15", "reason": "Arrived broken", "amount": 22.94, "status": "completed", "notes": "Full refund including shipping. Mug shattered in transit."},
+  {"refund_id": "REF-005", "order_id": "ORD-1011", "date": "2025-02-16", "reason": "Duplicate order", "amount": 65.38, "status": "completed", "notes": "Customer accidentally placed same order twice. Full refund for duplicate."},
+  {"refund_id": "REF-006", "order_id": "ORD-1015", "date": "2025-02-17", "reason": "Not as described", "amount": 32.00, "status": "pending", "notes": "Customer says mug color doesn't match listing. Awaiting return shipment."},
+  {"refund_id": "REF-007", "order_id": "ORD-1016", "date": "2025-02-17", "reason": "Defective item", "amount": 34.99, "status": "pending", "notes": "Lamp flickers. Customer requested replacement; we're processing as refund then reorder."},
+  {"refund_id": "REF-008", "order_id": "ORD-1020", "date": "2025-02-18", "reason": "Order cancelled", "amount": 28.32, "status": "completed", "notes": "Cancelled before ship. Full refund issued same day."}
+]

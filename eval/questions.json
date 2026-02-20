@@ -1,0 +1,42 @@
+{
+  "refunds_and_policy": [
+    "What is our refund policy for defective items?",
+    "Can we offer a partial refund for a damaged mug?",
+    "How do we handle chargebacks?",
+    "What should I tell a customer who wants their money back?",
+    "Is there a restocking fee for returns?",
+    "When can we refuse a refund?"
+  ],
+  "shipping_delays": [
+    "A customer says their order is late. What do I do?",
+    "How do we handle shipping delay complaints?",
+    "Where is my order?",
+    "What if tracking shows delivered but customer says they never got it?",
+    "Who handles missed delivery follow-up?",
+    "What's our policy on late delivery?"
+  ],
+  "inventory_and_restocking": [
+    "We're out of stock on WIDGET-A. When should we reorder?",
+    "What are our reorder points for best sellers?",
+    "How do we avoid stockouts across Shopify and Amazon?",
+    "Which SKUs are low stock?",
+    "Should we allow backorders for the cable?",
+    "What's the process for restocking after a return?"
+  ],
+  "revenue_dips_and_anomalies": [
+    "Why did revenue drop last week?",
+    "Which orders had the highest refund rate?",
+    "Tell me about Casey Dunn",
+    "Summarize refunds over $30",
+    "Are there any duplicate or suspicious orders?",
+    "Which channel has the most returns?"
+  ],
+  "unclear_questions_clarification": [
+    "What about the thing?",
+    "Can you fix it?",
+    "Handle that for me",
+    "The usual process",
+    "What did we decide?",
+    "Check the policy"
+  ]
+}

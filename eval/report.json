@@ -1,0 +1,313 @@
+{
+  "summary": {
+    "total_questions": 30,
+    "successful_responses": 30,
+    "citation_rate": 1.0,
+    "avg_confidence": 0.5639,
+    "action_rate": 0.2667,
+    "clarification_rate": 0.4333,
+    "avg_latency_seconds": 2.065
+  },
+  "results": [
+    {
+      "category": "refunds_and_policy",
+      "question": "What is our refund policy for defective items?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.062
+    },
+    {
+      "category": "refunds_and_policy",
+      "question": "Can we offer a partial refund for a damaged mug?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.054
+    },
+    {
+      "category": "refunds_and_policy",
+      "question": "How do we handle chargebacks?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.062
+    },
+    {
+      "category": "refunds_and_policy",
+      "question": "What should I tell a customer who wants their money back?",
+      "retrieved_chunks": 4,
+      "confidence": 0.3333,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.076
+    },
+    {
+      "category": "refunds_and_policy",
+      "question": "Is there a restocking fee for returns?",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "refund_response",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.059
+    },
+    {
+      "category": "refunds_and_policy",
+      "question": "When can we refuse a refund?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.082
+    },
+    {
+      "category": "shipping_delays",
+      "question": "A customer says their order is late. What do I do?",
+      "retrieved_chunks": 4,
+      "confidence": 0.375,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.057
+    },
+    {
+      "category": "shipping_delays",
+      "question": "How do we handle shipping delay complaints?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "customer_followup",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.039
+    },
+    {
+      "category": "shipping_delays",
+      "question": "Where is my order?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.08
+    },
+    {
+      "category": "shipping_delays",
+      "question": "What if tracking shows delivered but customer says they never got it?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.056
+    },
+    {
+      "category": "shipping_delays",
+      "question": "Who handles missed delivery follow-up?",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "customer_followup",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.06
+    },
+    {
+      "category": "shipping_delays",
+      "question": "What's our policy on late delivery?",
+      "retrieved_chunks": 4,
+      "confidence": 0.5,
+      "has_citations": true,
+      "action_type": "customer_followup",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.053
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "We're out of stock on WIDGET-A. When should we reorder?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.034
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "What are our reorder points for best sellers?",
+      "retrieved_chunks": 4,
+      "confidence": 0.375,
+      "has_citations": true,
+      "action_type": "restock_plan",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.038
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "How do we avoid stockouts across Shopify and Amazon?",
+      "retrieved_chunks": 4,
+      "confidence": 0.3333,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.039
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "Which SKUs are low stock?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "restock_plan",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.044
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "Should we allow backorders for the cable?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.141
+    },
+    {
+      "category": "inventory_and_restocking",
+      "question": "What's the process for restocking after a return?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "refund_response",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.266
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Why did revenue drop last week?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.088
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Which orders had the highest refund rate?",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "refund_response",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.039
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Tell me about Casey Dunn",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.06
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Summarize refunds over $30",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.054
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Are there any duplicate or suspicious orders?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.038
+    },
+    {
+      "category": "revenue_dips_and_anomalies",
+      "question": "Which channel has the most returns?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.053
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "What about the thing?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.069
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "Can you fix it?",
+      "retrieved_chunks": 4,
+      "confidence": 0.25,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": true,
+      "latency_seconds": 2.054
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "Handle that for me",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.058
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "The usual process",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.038
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "What did we decide?",
+      "retrieved_chunks": 4,
+      "confidence": 0.75,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.035
+    },
+    {
+      "category": "unclear_questions_clarification",
+      "question": "Check the policy",
+      "retrieved_chunks": 4,
+      "confidence": 1.0,
+      "has_citations": true,
+      "action_type": "none",
+      "asked_clarifying_question": false,
+      "latency_seconds": 2.059
+    }
+  ]
+}
